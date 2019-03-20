@@ -1,1 +1,0 @@
-![Fondo tecnológico](https://image.freepik.com/foto-gratis/fondo-abstracto-technologico-lineas-conectividad_1048-5570.jpg)
