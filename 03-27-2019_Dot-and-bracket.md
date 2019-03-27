@@ -63,3 +63,7 @@ Sin embargo, lo que yo no imaginaba es que también se pudiera acceder a esas cl
     //Nombre por defecto
 
 [Código en gist](https://gist.github.com/Alienah/8f2c9de51b60a927fb520171c2120bdb)
+
+Links:
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Property_Accessors
