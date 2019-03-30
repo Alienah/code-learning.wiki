@@ -6,6 +6,7 @@ Devuelve un array con los resultados de la funcionalidad que se haya especificad
 
 De modo que la implementación de lo que haría map por dentro sería algo así:
 
+```js
     function map(fn, array) {
         let newArray = [];
         for (let i = 0; i < array.length; i++) {
@@ -15,6 +16,7 @@ De modo que la implementación de lo que haría map por dentro sería algo así:
         }
         return newArray;
     };
+```
 
 * FILTER
 
@@ -22,6 +24,7 @@ Crea un array con los elementos que cumplan la condición especificada
 
 La implementación sería algo así:
 
+```js
     function filter(predicate, array) {
         //devuelve un array que cumple el predicado
         let filterArray = [];
@@ -33,6 +36,7 @@ La implementación sería algo así:
         }
         return filterArray;
     };
+```
 
 * REDUCE
 
@@ -40,6 +44,7 @@ Aplica una función a un acumulador y a cada elemento del array y devuelve el va
 
 La implementación sería algo así:
 
+```js
     function reduce(fn, baseValue, array) {
         //devuelve un valor del mismo tipo que baseValue
         //la funcion procesa el acumulador o baseValue y el elemento dentro del array y devuelve el acumulador
@@ -50,3 +55,4 @@ La implementación sería algo así:
         }
         return acc;
     };
+```
