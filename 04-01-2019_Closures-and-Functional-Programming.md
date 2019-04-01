@@ -47,13 +47,13 @@ Mmmm pues ahora que veo esto... me suena como de algo... Anda, claro! **Las func
 Las closures nos van a permitir definir funciones (padre) que aplican un parámetro y devuelven otra función (closure) con otro parámetro diferente y así sucesivamente. A ver si podemos ver un ejemplo no tan inútil:
 
 ```js
-    function asignarClase(className) {
+    function assignClass(className) {
         return function(element) {
             document.getElementbyId(element).classList.add(className);
         }
     }
-    const hideElement = asignarClase('hide');
-    const showElement = asignarClase('show');
+    const hideElement = assignClass('hide');
+    const showElement = assignClass('show');
     hideElement('myId');
     showElement('myId');
 ```
