@@ -69,3 +69,10 @@ Lo que queremos comprobar entonces no es el resultado de la suma en sí, sino qu
 
 Por eso hemos simulado un método save, que lo único que hace es inyectar un objeto con una propiedad en la que insertamos en resultado para poder realizar las comprobaciones pertinentes. Es decir, nos inventamos lo que hace esa función y usamos ese objeto para comprobar qué valor recibe el método o si lo recibe.
 
+```js
+client.save = (result) => {
+    saveResult = result
+};
+```
+
+Esto es lo que se conoce como **_mock_** y, en concreto, dentro de los tipos de mocks que hay, es de tipo **_spy_** (espía)
