@@ -1,4 +1,4 @@
-# Testing Action Functions
+# Javascript 007. Spy Mock
 
 Las funciones tipo _query_, es decir, que tienen un return, por lo general son muy fáciles de testear, porque siempre devuelven un resultado.
 
