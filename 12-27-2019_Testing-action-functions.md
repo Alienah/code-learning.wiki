@@ -75,4 +75,6 @@ client.save = (result) => {
 };
 ```
 
-Esto es lo que se conoce como **_mock_** y, en concreto, dentro de los tipos de mocks que hay, es de tipo **_spy_** (espía)
+Esto es lo que se conoce como **_mock_** y, en concreto, dentro de los tipos de mocks que hay, es de tipo **_spy_** (espía).
+
+Así pues, un mock spy, es una función u objecto que tiene la capacidad de retener cosas que han ocurrido durante la ejecución de la función de la cual es colaborador. En nuestro caso, el método save de la dependencia client, que hemos redefinido en nuestro test, ha retenido el resultado que se obtiene de la ejecución de la función calculate y nos está ayudando a realizar las comprobaciones anteriormente descritas.
